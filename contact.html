@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Nadun Abeysinghe</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo"><span></span></div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="page-hero-content animate-up">
+      <!--<div class="section-label">Get in Touch</div>-->
+      <h1 class="page-hero-title">Let's <em>Talk</em></h1>
+      <p class="page-hero-sub">Have a project in mind, a question, or just want to say hello? I'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section contact-section">
+    <div class="container contact-grid">
+
+      <!-- LEFT: Info -->
+      <div class="contact-info animate-up">
+        <h2 class="section-title"><em>Hello</em></h2>
+        <p class="contact-intro">I'm always open to discussing new opportunities, creative ideas, or how we can work together. Drop me a message and I'll get back to you within 24 hours.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="contact-icon" style="background:var(--peach-light)">
+              <i class="fas fa-envelope" style="color:var(--peach)"></i>
+            </div>
+            <div>
+              <span class="contact-detail-label">Email</span>
+              <span class="contact-detail-value">nabeysinghe2006@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-icon" style="background:var(--mint-light)">
+              <i class="fas fa-map-marker-alt" style="color:var(--mint)"></i>
+            </div>
+            <div>
+              <span class="contact-detail-label">Location</span>
+              <span class="contact-detail-value">Moratuwa, Sri Lanka</span>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-icon" style="background:var(--lavender-light)">
+              <i class="fab fa-medium" style="color:var(--lavender)"></i>
+            </div>
+            <div>
+              <span class="contact-detail-label">Medium</span>
+              <a href="https://medium.com/@nabeysinghe2006" target="_blank" class="contact-detail-value contact-link">medium.com/@nabeysinghe2006</a>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-icon" style="background:var(--sky-light)">
+              <i class="fas fa-calendar-check" style="color:var(--sky)"></i>
+            </div>
+            <div>
+              <span class="contact-detail-label">Availability</span>
+              <span class="contact-detail-value available-badge"><span class="pulse-dot"></span> Available for Projects</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <p>Find me on</p>
+          <div class="social-row">
+            <a href="https://medium.com/@nabeysinghe2006" target="_blank" aria-label="Medium" class="social-pill"><i class="fab fa-medium"></i> Medium</a>
+            <a href="https://github.com/N-Abeysinghe" aria-label="GitHub" class="social-pill"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/nadun-abeysinghe-b71474406/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BMnVkA8ilSACZ9RmV44p6GQ%3D%3D" aria-label="LinkedIn" class="social-pill"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="contact-form-wrap animate-up" style="animation-delay:0.15s">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name"/>
+              <span class="field-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email"/>
+              <span class="field-error" id="emailError"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What is this about?" required/>
+            <span class="field-error" id="subjectError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project, idea, or question..." rows="6" required></textarea>
+            <span class="field-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+            <span class="btn-text">Send Message</span>
+            <i class="fas fa-paper-plane btn-icon"></i>
+          </button>
+        </form>
+
+        <!-- Success Message -->
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+          <h3>Message Sent!</h3>
+          <p>Thank you for reaching out, <span id="senderName"></span>! I'll get back to you within 24 hours.</p>
+          <button class="btn btn-ghost" id="resetBtn">Send Another Message</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 Nadun Abeysinghe. Crafted with <i class="fas fa-heart" style="color:var(--peach)"></i></p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

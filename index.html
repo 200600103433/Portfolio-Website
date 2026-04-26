@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nadun Abeysinghe — Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo"><span></span></div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting animate-up" style="animation-delay:0.1s">Hello, I'm</p>
+      <h1 class="hero-name animate-up" style="animation-delay:0.25s"><b>Nadun</b><br/><em><b>Abeysinghe</b></em></h1>
+      <p class="hero-role animate-up" style="animation-delay:0.4s">Undergraduate</p>
+      <p class="hero-bio animate-up" style="animation-delay:0.55s">I craft beautiful, responsive web experiences with clean code and thoughtful design. Passionate about turning ideas into elegant digital solutions.</p>
+      <div class="hero-cta animate-up" style="animation-delay:0.7s">
+        <a href="contact.html" class="btn btn-primary">Contact me</a>
+        <a href="blog.html" class="btn btn-ghost">Read My Blog</a>
+      </div>
+      <div class="hero-socials animate-up" style="animation-delay:0.85s">
+        <a href="https://medium.com/@nabeysinghe2006" target="_blank" aria-label="Medium"><i class="fab fa-medium"></i></a>
+        <a href="https://github.com/N-Abeysinghe" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/nadun-abeysinghe-b71474406/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+    <div class="hero-avatar animate-right" style="animation-delay:0.3s">
+      <div class="avatar-ring"></div>
+      <div class="avatar-circle">
+        <div class="avatar-initials"><img src="myphoto.jpeg" alt="NA"></div>
+      </div>
+      <div class="avatar-badge">
+        <i class="fas fa-code"></i>
+        <span>undergraduate</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about">
+    <div class="container">
+      <div class="section-label">About Me</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Undergraduate<br/><em> <b>Information Technology & management</b></em><br><em>UNIVERSITY OF MORATUWA</em></h2>
+          <p>I am an undergraduate pursuing a degree in Information Technology and Management at the Faculty of Information Technology, University of Moratuwa.</p>
+          <p>When I'm not coding, I'm writing about web development on Medium, exploring new frameworks.</p>
+        </div>
+        <div class="about-img-wrap">
+          <div class="about-card">
+            <div class="about-card-inner">
+              <i class="fas fa-laptop-code"></i>
+              <h3>Front-End</h3>
+              <p>HTML · CSS · JavaScript · React</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-inner">
+              <i class="fas fa-server"></i>
+              <h3>Back-End</h3>
+              <p>Node.js · PHP · MySQL · REST APIs</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-inner">
+              <i class="fas fa-paint-brush"></i>
+              <h3>Design</h3>
+              <p>Figma · Responsive Design · UI/UX</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-inner">
+              <i class="fas fa-tools"></i>
+              <h3>Tools</h3>
+              <p>Git · VS Code · Docker · Webpack</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <div class="container cta-inner">
+      <div>
+        <h2>Let's build something <em>beautiful</em> together</h2>
+        <p>Open to freelance projects and full-time opportunities.</p>
+      </div>
+      <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 Nadun Abeysinghe. Crafted with <i class="fas fa-heart" style="color:var(--peach)"></i></p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
